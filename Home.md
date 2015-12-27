@@ -10,6 +10,8 @@
 
 [**Examples**](https://github.com/NVentimiglia/Realtime-Unity3d/wiki/4\)-Examples)
 
+[**Lobby Quickstart**](https://github.com/NVentimiglia/Realtime-Unity3d/wiki/5\)-Lobby-Quickstart)
+
 #### More
 
 [**Realtime Account**](https://accounts.realtime.co/login/)

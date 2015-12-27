@@ -17,8 +17,8 @@ Once unpacked, you will find a number of scripts and plugins in your project und
     - **Demo**
     - **Lobby**
     - **Ortc**
-     - **Internal**
+       - **Internal**
     - **Plugins**
-     - **x86**
-     - **armeabi-v7a**
-     - **IOS**
+       - **x86**
+       - **armeabi-v7a**
+       - **IOS**

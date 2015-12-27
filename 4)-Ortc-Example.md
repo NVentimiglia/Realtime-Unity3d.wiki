@@ -1,1 +1,0 @@
-Lobby Example Scene

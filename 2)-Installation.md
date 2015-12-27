@@ -13,12 +13,14 @@ For more information on unity packages, please visit the [official documentation
 Once unpacked, you will find a number of scripts and plugins in your project under the /Realtime/ folder. Lets review the package hierarchy.
 
 - **Assets**
-  - **Realtime**
-    - **Demo**
-    - **Lobby**
-    - **Ortc**
-       - **Internal**
-    - **Plugins**
-       - **x86**
-       - **armeabi-v7a**
-       - **IOS**
+  - **Realtime** Plugin Root
+    - **Demo** Demo scenes and scripts
+    - **Lobby** A lobby system featuring user presence, chat, rpcs, and room discovery
+    - **Ortc** The core messaging client
+       - **Internal** Internal scripts for the core messaging client
+    - **Plugins** Native plugins
+       - **x86** Android x86 plugins
+       - **armeabi-v7a** Android armeabi plugins
+       - **IOS** Native IOS plugins
+
+**The Demo, and Lobby folders require Unity 5.3.1**, please remove for backwards compatibility.

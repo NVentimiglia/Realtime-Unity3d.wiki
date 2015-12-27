@@ -24,7 +24,7 @@ The lobby example is a low level system which seeks to replicate common game ser
 * While in a room :
   * Users will receive presence notifications of the other users
   * Users may send chat and RPC messages to one another
-
+  * An 'Authority' (client) is selected based on join time.
 
 ### Lobby Config
 

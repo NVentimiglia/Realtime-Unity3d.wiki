@@ -4,6 +4,6 @@ Welcome to the Realtime-Unity3d wiki!
 
 [**Installation**](https://github.com/NVentimiglia/Realtime-Unity3d/wiki/2\)-Installation)
 
-[**Home**](https://github.com/NVentimiglia/Realtime-Unity3d/wiki/)
+[**Platform Considerations**](https://github.com/NVentimiglia/Realtime-Unity3d/wiki/3\)-Platform-Considerations)
 
-[**Home**](https://github.com/NVentimiglia/Realtime-Unity3d/wiki/)
+[**Examples**](https://github.com/NVentimiglia/Realtime-Unity3d/wiki/4\)-Examples)

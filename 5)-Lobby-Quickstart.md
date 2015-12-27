@@ -60,6 +60,11 @@ public event Action<UserDetails> OnRoomUserAdd = delegate { };
 public event Action<UserDetails> OnRoomUserRemove = delegate { };
 
 /// <summary>
+/// when a the room authority changes
+/// </summary>
+public event Action<UserDetails> OnRoomAuthority= delegate { };
+
+/// <summary>
 /// Raised when self joins the lobby
 /// </summary>
 public event Action OnLobbyEnter = delegate { };

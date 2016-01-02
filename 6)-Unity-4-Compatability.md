@@ -23,7 +23,7 @@ The lobby system requires a json serializer. You will need to include a json ser
 #### LobbyService:Init()
 
 `````
-LobbyService:Init(OrtcClient client, string appKey, string privateKey, string url, bool isCluster)
+Init()
         {
             //TODO Unity 5.2 and below, add your json serializer here
 #if UNITY_4_7

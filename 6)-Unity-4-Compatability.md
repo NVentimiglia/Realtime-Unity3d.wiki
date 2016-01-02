@@ -7,34 +7,28 @@ The lobby system requires a json serializer. You will need to include a json ser
 #### LobbyExample:DoRPC()
 
 `````
-  void DoRPC()
-        {
-#if UNITY_4_7
+void DoRPC() {
+            #if UNITY_4_7
             UnityEngine.Debug.LogWarning("Please Add a JsonSerializer Here.");
-#else
+            #else
             _lobby.SendLobbyRPC(new CustomRPC
             {
                 Message = JsonUtility.ToJson(new CustomRPC { Message = "Hello" })
             });
-#endif
-        }
+            #endif
+}
 `````
 
 #### LobbyService:Init()
 
 `````
-Init()
-        {
-            //TODO Unity 5.2 and below, add your json serializer here
-#if UNITY_4_7
+Init() {
+            #if UNITY_4_7
             Debug.LogWarning("Please Add a JsonSerializer Here.");
-#else
+            #else
             _toJson = JsonUtility.ToJson;
             _fromJson = JsonUtility.FromJson;
-#endif
-
-            Instance = new LobbyService(client, appKey, privateKey, url, isCluster);
-            return Instance;
+            #endif
         }
 `````
 

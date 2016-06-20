@@ -34,14 +34,14 @@ else
 // Metadata should be a username or user id
 _ortc.ConnectionMetadata = ClientMetaData;
 _ortc.HeartbeatActive = Heartbeat;
-_ortc.Connect(ApplicationKey, AuthToken);
+_ortc.Connect("ApplicationKey", "AuthToken");
 
 `````
 ### Subscribe
 
 `````
-_ortc.Subscribe(Channel, true, OnMessageCallback);
-_ortc.Unsubscribe(Channel);
+_ortc.Subscribe("Channel", true, OnMessageCallback);
+_ortc.Unsubscribe("Channel");
 
 private void OnMessageCallback(string channel, string message)
 {
